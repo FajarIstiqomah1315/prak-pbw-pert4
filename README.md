@@ -5,7 +5,7 @@ Tampil WEB HASIL BREEZE
 Halaman Utama (Welcome Page)
 Tampilan awal aplikasi Laravel setelah instalasi Breeze.
 Pada bagian kanan atas terdapat tautan Log in dan Register.
-<img width="1009" height="567" alt="image" src="https://github.com/user-attachments/assets/35a62101-fe78-455e-9bd2-c43674480678" />
+
 
 Halaman Register
 Menyediakan form pendaftaran akun baru dengan kolom Name, Email, Password, dan Confirm Password.
