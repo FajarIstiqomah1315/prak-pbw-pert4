@@ -5,24 +5,21 @@ Tampil WEB HASIL BREEZE
 Halaman Utama (Welcome Page)
 Tampilan awal aplikasi Laravel setelah instalasi Breeze.
 Pada bagian kanan atas terdapat tautan Log in dan Register.
-
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b497c59b-99f4-4e7e-91fb-7a93bbdc585a" />
 
 Halaman Register
 Menyediakan form pendaftaran akun baru dengan kolom Name, Email, Password, dan Confirm Password.
 Setelah pendaftaran berhasil, pengguna diarahkan ke halaman dashboard.
-<img width="1012" height="570" alt="image" src="https://github.com/user-attachments/assets/69f9e622-f7d6-47cf-b27b-f805cd52d488" />
+<img width="1362" height="767" alt="image" src="https://github.com/user-attachments/assets/a3b2b7af-8966-4270-91c6-552c3c7c9321" />
+<img width="1364" height="768" alt="image" src="https://github.com/user-attachments/assets/73a12fbc-3787-45d1-b807-55ee250b2d8b" />
+<img width="1366" height="767" alt="image" src="https://github.com/user-attachments/assets/c37673bf-3eb4-4378-9ea9-50733407fd1d" />
 
 Halaman Login
 Digunakan untuk masuk menggunakan akun yang sudah terdaftar.
 Jika kredensial benar, pengguna diarahkan ke dashboard.
-<img width="1010" height="565" alt="image" src="https://github.com/user-attachments/assets/6809142d-f47b-40e9-8356-0710046771e3" />
+<img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/ab5d167a-2458-426b-b272-0eef4f15b944" />
+
 
 Halaman Dashboard (Setelah Login)
 Halaman ini muncul setelah login berhasil, menandakan proses autentikasi berjalan dengan baik.
-<img width="1364" height="726" alt="image" src="https://github.com/user-attachments/assets/d9b27627-1125-4214-8ac6-a98059618411" />
-
-Database
-Struktur database yang digunakan pada praktikum ini.
-<img width="1011" height="554" alt="image" src="https://github.com/user-attachments/assets/c029f60b-7f85-40ec-95ad-131435fa135b" />
-<img width="1010" height="541" alt="image" src="https://github.com/user-attachments/assets/8613c6e0-e88c-4ef3-b0fa-925cbebf17ff" />
-
+<img width="1366" height="767" alt="image" src="https://github.com/user-attachments/assets/6b588e02-0721-4a4f-805b-825a7302def2" />
